@@ -1,0 +1,6 @@
+# Netlify: correct MIME for static audio (optional; dev uses vite.config middleware)
+/tracks/*.wav
+  Content-Type: audio/wav
+
+/tracks/*.wave
+  Content-Type: audio/wav

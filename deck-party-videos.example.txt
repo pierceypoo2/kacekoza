@@ -1,0 +1,3 @@
+# Built-in URLs live in src/data/deckPartyVideos.ts (DEFAULT_DECK_PARTY_VIDEOS).
+# Optional extras: one https:// video URL per line in the tiny "clips" drawer (top-right),
+# or in .env as VITE_DECK_PARTY_VIDEOS (comma- or newline-separated).
